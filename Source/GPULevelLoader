@@ -1,0 +1,546 @@
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[EVENT]	Starting to create GPU data from level
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[INFO]	Created VulkanVertexBuffer component
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[INFO]	Created VulkanIndexBuffer component
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[INFO]	Vertex data prepared for GPU transfer
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[INFO]	Index data prepared for GPU transfer
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[INFO]	Triggered vertex buffer update
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[INFO]	Triggered index buffer update
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[EVENT]	Creating entities for level meshes
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[INFO]	Created entity for mesh: Bullet - Mesh 0
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[INFO]	Created entity for mesh: Bullet - Mesh 1
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[INFO]	Created entity for mesh: Cactus - Mesh 0
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[INFO]	Created entity for mesh: Ground - Mesh 0
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[INFO]	Created entity for mesh: Turtle - Mesh 0
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[INFO]	Created entity for mesh: Turtle - Mesh 1
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[INFO]	Created entity for mesh: Turtle - Mesh 2
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[INFO]	Created entity for mesh: Wall - Mesh 0
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[INFO]	Created entity for mesh: Wall.001 - Mesh 0
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[INFO]	Created entity for mesh: Wall.002 - Mesh 0
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[INFO]	Created entity for mesh: Wall.003 - Mesh 0
+[Tue May  6 20:56:43 2025] ThreadID[31896]	[SUCCESS]	Created all mesh entities for level data
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[EVENT]	Starting to create GPU data from level
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[INFO]	Created VulkanVertexBuffer component
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[INFO]	Created VulkanIndexBuffer component
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[INFO]	Vertex data prepared for GPU transfer
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[INFO]	Index data prepared for GPU transfer
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[INFO]	Triggered vertex buffer update
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[INFO]	Triggered index buffer update
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[EVENT]	Creating entities for level meshes
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[INFO]	Created entity for mesh: Bullet - Mesh 0
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[INFO]	Created entity for mesh: Bullet - Mesh 1
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[INFO]	Created entity for mesh: Cactus - Mesh 0
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[INFO]	Created entity for mesh: Ground - Mesh 0
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[INFO]	Created entity for mesh: Turtle - Mesh 0
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[INFO]	Created entity for mesh: Turtle - Mesh 1
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[INFO]	Created entity for mesh: Turtle - Mesh 2
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[INFO]	Created entity for mesh: Wall - Mesh 0
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[INFO]	Created entity for mesh: Wall.001 - Mesh 0
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[INFO]	Created entity for mesh: Wall.002 - Mesh 0
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[INFO]	Created entity for mesh: Wall.003 - Mesh 0
+[Fri May  9 21:55:10 2025] ThreadID[41028]	[SUCCESS]	Created all mesh entities for level data
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[EVENT]	Starting to create GPU data from level
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[INFO]	Created VulkanVertexBuffer component
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[INFO]	Created VulkanIndexBuffer component
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[INFO]	Vertex data prepared for GPU transfer
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[INFO]	Index data prepared for GPU transfer
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[INFO]	Triggered vertex buffer update
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[INFO]	Triggered index buffer update
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[EVENT]	Creating entities for level meshes
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[INFO]	Created entity for mesh: Bullet - Mesh 0
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[INFO]	Created entity for mesh: Bullet - Mesh 1
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[INFO]	Created entity for mesh: Cactus - Mesh 0
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[INFO]	Created entity for mesh: Ground - Mesh 0
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[INFO]	Created entity for mesh: Turtle - Mesh 0
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[INFO]	Created entity for mesh: Turtle - Mesh 1
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[INFO]	Created entity for mesh: Turtle - Mesh 2
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[INFO]	Created entity for mesh: Wall - Mesh 0
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[INFO]	Created entity for mesh: Wall.001 - Mesh 0
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[INFO]	Created entity for mesh: Wall.002 - Mesh 0
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[INFO]	Created entity for mesh: Wall.003 - Mesh 0
+[Thu May 15 20:07:49 2025] ThreadID[45172]	[SUCCESS]	Created all mesh entities for level data
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[EVENT]	Starting to create GPU data from level
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[INFO]	Created VulkanVertexBuffer component
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[INFO]	Created VulkanIndexBuffer component
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[INFO]	Vertex data prepared for GPU transfer
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[INFO]	Index data prepared for GPU transfer
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[INFO]	Triggered vertex buffer update
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[INFO]	Triggered index buffer update
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[SUCCESS]	Level data transferred to GPU buffers
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[EVENT]	Creating entities for level meshes
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[INFO]	Creating ModelManager in registry context
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 0
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 1
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[INFO]	Added MeshCollection for dynamic object: Bullet with 2 meshes
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[INFO]	Added dynamic mesh entity to collection: Cactus - Mesh 0
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[INFO]	Added MeshCollection for dynamic object: Cactus with 1 meshes
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 0
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 1
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 2
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[INFO]	Added MeshCollection for dynamic object: Turtle with 3 meshes
+[Thu May 15 20:08:23 2025] ThreadID[44240]	[SUCCESS]	Created all mesh entities for level data
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[EVENT]	Starting to create GPU data from level
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[INFO]	Created VulkanVertexBuffer component
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[INFO]	Created VulkanIndexBuffer component
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[INFO]	Vertex data prepared for GPU transfer
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[INFO]	Index data prepared for GPU transfer
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[INFO]	Triggered vertex buffer update
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[INFO]	Triggered index buffer update
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[SUCCESS]	Level data transferred to GPU buffers
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[EVENT]	Creating entities for level meshes
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[INFO]	Creating ModelManager in registry context
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 0
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 1
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[INFO]	Added MeshCollection for dynamic object: Bullet with 2 meshes
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[INFO]	Added dynamic mesh entity to collection: Cactus - Mesh 0
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[INFO]	Added MeshCollection for dynamic object: Cactus with 1 meshes
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 0
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 1
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 2
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[INFO]	Added MeshCollection for dynamic object: Turtle with 3 meshes
+[Sun May 18 10:47:58 2025] ThreadID[31372]	[SUCCESS]	Created all mesh entities for level data
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[EVENT]	Starting to create GPU data from level
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[INFO]	Created VulkanVertexBuffer component
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[INFO]	Created VulkanIndexBuffer component
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[INFO]	Vertex data prepared for GPU transfer
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[INFO]	Index data prepared for GPU transfer
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[INFO]	Triggered vertex buffer update
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[INFO]	Triggered index buffer update
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[SUCCESS]	Level data transferred to GPU buffers
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[EVENT]	Creating entities for level meshes
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[INFO]	Creating ModelManager in registry context
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 0
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 1
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[INFO]	Added MeshCollection for dynamic object: Bullet with 2 meshes
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[INFO]	Added dynamic mesh entity to collection: Cactus - Mesh 0
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[INFO]	Added MeshCollection for dynamic object: Cactus with 1 meshes
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 0
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 1
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 2
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[INFO]	Added MeshCollection for dynamic object: Turtle with 3 meshes
+[Sun May 18 10:50:34 2025] ThreadID[8852]	[SUCCESS]	Created all mesh entities for level data
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[EVENT]	Starting to create GPU data from level
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Created VulkanVertexBuffer component
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Created VulkanIndexBuffer component
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Vertex data prepared for GPU transfer
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Index data prepared for GPU transfer
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Triggered vertex buffer update
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Triggered index buffer update
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[SUCCESS]	Level data transferred to GPU buffers
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[EVENT]	Creating entities for level meshes
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Creating ModelManager in registry context
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Bullet
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 0
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 1
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Added MeshCollection for dynamic object: Bullet with 2 meshes and collision interface
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Cactus
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Added dynamic mesh entity to collection: Cactus - Mesh 0
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Added MeshCollection for dynamic object: Cactus with 1 meshes and collision interface
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Turtle
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 0
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 1
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 2
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Added MeshCollection for dynamic object: Turtle with 3 meshes and collision interface
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Created invisible obstacle entity for collidable object: Wall
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Created invisible obstacle entity for collidable object: Wall.001
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Created invisible obstacle entity for collidable object: Wall.002
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[INFO]	Created invisible obstacle entity for collidable object: Wall.003
+[Fri May 23 21:04:34 2025] ThreadID[30788]	[SUCCESS]	Created all mesh entities for level data
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[EVENT]	Starting to create GPU data from level
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Created VulkanVertexBuffer component
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Created VulkanIndexBuffer component
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Vertex data prepared for GPU transfer
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Index data prepared for GPU transfer
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Triggered vertex buffer update
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Triggered index buffer update
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[SUCCESS]	Level data transferred to GPU buffers
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[EVENT]	Creating entities for level meshes
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Creating ModelManager in registry context
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Bullet
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 0
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 1
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Added MeshCollection for dynamic object: Bullet with 2 meshes and collision interface
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Cactus
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Added dynamic mesh entity to collection: Cactus - Mesh 0
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Added MeshCollection for dynamic object: Cactus with 1 meshes and collision interface
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Turtle
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 0
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 1
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 2
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Added MeshCollection for dynamic object: Turtle with 3 meshes and collision interface
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Created invisible obstacle entity for collidable object: Wall
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Created invisible obstacle entity for collidable object: Wall.001
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Created invisible obstacle entity for collidable object: Wall.002
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[INFO]	Created invisible obstacle entity for collidable object: Wall.003
+[Mon May 26 20:40:54 2025] ThreadID[39472]	[SUCCESS]	Created all mesh entities for level data
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[EVENT]	Starting to create GPU data from level
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Created VulkanVertexBuffer component
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Created VulkanIndexBuffer component
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Vertex data prepared for GPU transfer
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Index data prepared for GPU transfer
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Triggered vertex buffer update
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Triggered index buffer update
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[SUCCESS]	Level data transferred to GPU buffers
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[EVENT]	Creating entities for level meshes
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Creating ModelManager in registry context
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Bullet
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 0
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 1
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Added MeshCollection for dynamic object: Bullet with 2 meshes and collision interface
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Cactus
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Added dynamic mesh entity to collection: Cactus - Mesh 0
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Added MeshCollection for dynamic object: Cactus with 1 meshes and collision interface
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Turtle
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 0
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 1
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 2
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Added MeshCollection for dynamic object: Turtle with 3 meshes and collision interface
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Created invisible obstacle entity for collidable object: Wall
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Created invisible obstacle entity for collidable object: Wall.001
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Created invisible obstacle entity for collidable object: Wall.002
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[INFO]	Created invisible obstacle entity for collidable object: Wall.003
+[Wed May 28 09:48:46 2025] ThreadID[51952]	[SUCCESS]	Created all mesh entities for level data
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[EVENT]	Starting to create GPU data from level
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Created VulkanVertexBuffer component
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Created VulkanIndexBuffer component
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Vertex data prepared for GPU transfer
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Index data prepared for GPU transfer
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Triggered vertex buffer update
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Triggered index buffer update
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[SUCCESS]	Level data transferred to GPU buffers
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[EVENT]	Creating entities for level meshes
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Creating ModelManager in registry context
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Bullet
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 0
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 1
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Added MeshCollection for dynamic object: Bullet with 2 meshes and collision interface
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Cactus
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Added dynamic mesh entity to collection: Cactus - Mesh 0
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Added MeshCollection for dynamic object: Cactus with 1 meshes and collision interface
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Turtle
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 0
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 1
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 2
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Added MeshCollection for dynamic object: Turtle with 3 meshes and collision interface
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Created invisible obstacle entity for collidable object: Wall
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Created invisible obstacle entity for collidable object: Wall.001
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Created invisible obstacle entity for collidable object: Wall.002
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[INFO]	Created invisible obstacle entity for collidable object: Wall.003
+[Sat May 31 16:26:05 2025] ThreadID[14572]	[SUCCESS]	Created all mesh entities for level data
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[EVENT]	Starting to create GPU data from level
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Created VulkanVertexBuffer component
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Created VulkanIndexBuffer component
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Vertex data prepared for GPU transfer
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Index data prepared for GPU transfer
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Triggered vertex buffer update
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Triggered index buffer update
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[SUCCESS]	Level data transferred to GPU buffers
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[EVENT]	Creating entities for level meshes
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Creating ModelManager in registry context
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Bullet
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 0
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 1
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Added MeshCollection for dynamic object: Bullet with 2 meshes and collision interface
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Cactus
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Added dynamic mesh entity to collection: Cactus - Mesh 0
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Added MeshCollection for dynamic object: Cactus with 1 meshes and collision interface
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Turtle
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 0
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 1
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 2
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Added MeshCollection for dynamic object: Turtle with 3 meshes and collision interface
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Created invisible obstacle entity for collidable object: Wall
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Created invisible obstacle entity for collidable object: Wall.001
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Created invisible obstacle entity for collidable object: Wall.002
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[INFO]	Created invisible obstacle entity for collidable object: Wall.003
+[Sun Jun 15 21:16:49 2025] ThreadID[29968]	[SUCCESS]	Created all mesh entities for level data
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[EVENT]	Starting to create GPU data from level
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Vertex data prepared for GPU transfer
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Index data prepared for GPU transfer
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Triggered vertex buffer update
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Triggered index buffer update
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[SUCCESS]	Level data transferred to GPU buffers
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[EVENT]	Creating entities for level meshes
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Bullet
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 0
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 1
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Added MeshCollection for dynamic object: Bullet with 2 meshes and collision interface
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Cactus
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Added dynamic mesh entity to collection: Cactus - Mesh 0
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Added MeshCollection for dynamic object: Cactus with 1 meshes and collision interface
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Turtle
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 0
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 1
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 2
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Added MeshCollection for dynamic object: Turtle with 3 meshes and collision interface
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Created invisible obstacle entity for collidable object: Wall
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Created invisible obstacle entity for collidable object: Wall.001
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Created invisible obstacle entity for collidable object: Wall.002
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[INFO]	Created invisible obstacle entity for collidable object: Wall.003
+[Sun Jun 15 21:17:12 2025] ThreadID[29968]	[SUCCESS]	Created all mesh entities for level data
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[EVENT]	Starting to create GPU data from level
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Vertex data prepared for GPU transfer
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Index data prepared for GPU transfer
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Triggered vertex buffer update
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Triggered index buffer update
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[SUCCESS]	Level data transferred to GPU buffers
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[EVENT]	Creating entities for level meshes
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Bullet
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 0
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 1
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Added MeshCollection for dynamic object: Bullet with 2 meshes and collision interface
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Cactus
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Added dynamic mesh entity to collection: Cactus - Mesh 0
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Added MeshCollection for dynamic object: Cactus with 1 meshes and collision interface
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Turtle
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 0
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 1
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 2
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Added MeshCollection for dynamic object: Turtle with 3 meshes and collision interface
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Created invisible obstacle entity for collidable object: Wall
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Created invisible obstacle entity for collidable object: Wall.001
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Created invisible obstacle entity for collidable object: Wall.002
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[INFO]	Created invisible obstacle entity for collidable object: Wall.003
+[Sun Jun 15 21:18:17 2025] ThreadID[29968]	[SUCCESS]	Created all mesh entities for level data
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[EVENT]	Starting to create GPU data from level
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Created VulkanVertexBuffer component
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Created VulkanIndexBuffer component
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Vertex data prepared for GPU transfer
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Index data prepared for GPU transfer
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Triggered vertex buffer update
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Triggered index buffer update
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[SUCCESS]	Level data transferred to GPU buffers
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[EVENT]	Creating entities for level meshes
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Creating ModelManager in registry context
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Bullet
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 0
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 1
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Added MeshCollection for dynamic object: Bullet with 2 meshes and collision interface
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Cactus
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Added dynamic mesh entity to collection: Cactus - Mesh 0
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Added MeshCollection for dynamic object: Cactus with 1 meshes and collision interface
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Turtle
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 0
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 1
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 2
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Added MeshCollection for dynamic object: Turtle with 3 meshes and collision interface
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Created invisible obstacle entity for collidable object: Wall
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Created invisible obstacle entity for collidable object: Wall.001
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Created invisible obstacle entity for collidable object: Wall.002
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[INFO]	Created invisible obstacle entity for collidable object: Wall.003
+[Tue Aug  5 19:10:32 2025] ThreadID[39304]	[SUCCESS]	Created all mesh entities for level data
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[EVENT]	Starting to create GPU data from level
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Created VulkanVertexBuffer component
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Created VulkanIndexBuffer component
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Vertex data prepared for GPU transfer
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Index data prepared for GPU transfer
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Triggered vertex buffer update
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Triggered index buffer update
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[SUCCESS]	Level data transferred to GPU buffers
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[EVENT]	Creating entities for level meshes
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Creating ModelManager in registry context
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Bullet
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 0
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 1
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Added MeshCollection for dynamic object: Bullet with 2 meshes and collision interface
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Cactus
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Added dynamic mesh entity to collection: Cactus - Mesh 0
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Added MeshCollection for dynamic object: Cactus with 1 meshes and collision interface
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Turtle
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 0
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 1
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 2
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Added MeshCollection for dynamic object: Turtle with 3 meshes and collision interface
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Created invisible obstacle entity for collidable object: Wall
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Created invisible obstacle entity for collidable object: Wall.001
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Created invisible obstacle entity for collidable object: Wall.002
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[INFO]	Created invisible obstacle entity for collidable object: Wall.003
+[Tue Aug  5 19:38:23 2025] ThreadID[23580]	[SUCCESS]	Created all mesh entities for level data
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[EVENT]	Starting to create GPU data from level
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Created VulkanVertexBuffer component
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Created VulkanIndexBuffer component
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Vertex data prepared for GPU transfer
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Index data prepared for GPU transfer
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Triggered vertex buffer update
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Triggered index buffer update
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[SUCCESS]	Level data transferred to GPU buffers
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[EVENT]	Creating entities for level meshes
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Creating ModelManager in registry context
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Bullet
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 0
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 1
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Added MeshCollection for dynamic object: Bullet with 2 meshes and collision interface
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Cactus
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Added dynamic mesh entity to collection: Cactus - Mesh 0
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Added MeshCollection for dynamic object: Cactus with 1 meshes and collision interface
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Turtle
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 0
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 1
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 2
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Added MeshCollection for dynamic object: Turtle with 3 meshes and collision interface
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Created invisible obstacle entity for collidable object: Wall
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Created invisible obstacle entity for collidable object: Wall.001
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Created invisible obstacle entity for collidable object: Wall.002
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[INFO]	Created invisible obstacle entity for collidable object: Wall.003
+[Tue Aug  5 19:49:03 2025] ThreadID[43720]	[SUCCESS]	Created all mesh entities for level data
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[EVENT]	Starting to create GPU data from level
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Created VulkanVertexBuffer component
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Created VulkanIndexBuffer component
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Vertex data prepared for GPU transfer
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Index data prepared for GPU transfer
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Triggered vertex buffer update
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Triggered index buffer update
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[SUCCESS]	Level data transferred to GPU buffers
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[EVENT]	Creating entities for level meshes
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Creating ModelManager in registry context
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Bullet
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 0
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 1
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Added MeshCollection for dynamic object: Bullet with 2 meshes and collision interface
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Cactus
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Added dynamic mesh entity to collection: Cactus - Mesh 0
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Added MeshCollection for dynamic object: Cactus with 1 meshes and collision interface
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Turtle
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 0
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 1
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 2
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Added MeshCollection for dynamic object: Turtle with 3 meshes and collision interface
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Created invisible obstacle entity for collidable object: Wall
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Created invisible obstacle entity for collidable object: Wall.001
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Created invisible obstacle entity for collidable object: Wall.002
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[INFO]	Created invisible obstacle entity for collidable object: Wall.003
+[Tue Aug  5 21:00:52 2025] ThreadID[46272]	[SUCCESS]	Created all mesh entities for level data
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[EVENT]	Starting to create GPU data from level
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Created VulkanVertexBuffer component
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Created VulkanIndexBuffer component
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Vertex data prepared for GPU transfer
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Index data prepared for GPU transfer
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Triggered vertex buffer update
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Triggered index buffer update
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[SUCCESS]	Level data transferred to GPU buffers
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[EVENT]	Creating entities for level meshes
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Creating ModelManager in registry context
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Bullet
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 0
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 1
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Added MeshCollection for dynamic object: Bullet with 2 meshes and collision interface
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Cactus
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Added dynamic mesh entity to collection: Cactus - Mesh 0
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Added MeshCollection for dynamic object: Cactus with 1 meshes and collision interface
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Turtle
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 0
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 1
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 2
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Added MeshCollection for dynamic object: Turtle with 3 meshes and collision interface
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Created invisible obstacle entity for collidable object: Wall
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Created invisible obstacle entity for collidable object: Wall.001
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Created invisible obstacle entity for collidable object: Wall.002
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[INFO]	Created invisible obstacle entity for collidable object: Wall.003
+[Tue Aug  5 21:09:31 2025] ThreadID[12340]	[SUCCESS]	Created all mesh entities for level data
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[EVENT]	Starting to create GPU data from level
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Created VulkanVertexBuffer component
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Created VulkanIndexBuffer component
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Vertex data prepared for GPU transfer
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Index data prepared for GPU transfer
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Triggered vertex buffer update
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Triggered index buffer update
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[SUCCESS]	Level data transferred to GPU buffers
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[EVENT]	Creating entities for level meshes
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Creating ModelManager in registry context
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Bullet
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 0
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 1
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Added MeshCollection for dynamic object: Bullet with 2 meshes and collision interface
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Cactus
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Added dynamic mesh entity to collection: Cactus - Mesh 0
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Added MeshCollection for dynamic object: Cactus with 1 meshes and collision interface
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Turtle
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 0
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 1
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 2
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Added MeshCollection for dynamic object: Turtle with 3 meshes and collision interface
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Created invisible obstacle entity for collidable object: Wall
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Created invisible obstacle entity for collidable object: Wall.001
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Created invisible obstacle entity for collidable object: Wall.002
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[INFO]	Created invisible obstacle entity for collidable object: Wall.003
+[Tue Aug  5 21:15:49 2025] ThreadID[42708]	[SUCCESS]	Created all mesh entities for level data
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[EVENT]	Starting to create GPU data from level
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Created VulkanVertexBuffer component
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Created VulkanIndexBuffer component
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Vertex data prepared for GPU transfer
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Index data prepared for GPU transfer
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Triggered vertex buffer update
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Triggered index buffer update
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[SUCCESS]	Level data transferred to GPU buffers
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[EVENT]	Creating entities for level meshes
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Creating ModelManager in registry context
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Bullet
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 0
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 1
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Added MeshCollection for dynamic object: Bullet with 2 meshes and collision interface
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Cactus
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Added dynamic mesh entity to collection: Cactus - Mesh 0
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Added MeshCollection for dynamic object: Cactus with 1 meshes and collision interface
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Turtle
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 0
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 1
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 2
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Added MeshCollection for dynamic object: Turtle with 3 meshes and collision interface
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Created invisible obstacle entity for collidable object: Wall
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Created invisible obstacle entity for collidable object: Wall.001
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Created invisible obstacle entity for collidable object: Wall.002
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[INFO]	Created invisible obstacle entity for collidable object: Wall.003
+[Tue Aug  5 21:17:41 2025] ThreadID[48264]	[SUCCESS]	Created all mesh entities for level data
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[EVENT]	Starting to create GPU data from level
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Created VulkanVertexBuffer component
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Created VulkanIndexBuffer component
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Vertex data prepared for GPU transfer
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Index data prepared for GPU transfer
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Triggered vertex buffer update
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Triggered index buffer update
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[SUCCESS]	Level data transferred to GPU buffers
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[EVENT]	Creating entities for level meshes
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Creating ModelManager in registry context
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Bullet
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 0
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 1
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Added MeshCollection for dynamic object: Bullet with 2 meshes and collision interface
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Cactus
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Added dynamic mesh entity to collection: Cactus - Mesh 0
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Added MeshCollection for dynamic object: Cactus with 1 meshes and collision interface
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Turtle
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 0
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 1
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 2
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Added MeshCollection for dynamic object: Turtle with 3 meshes and collision interface
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Created invisible obstacle entity for collidable object: Wall
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Created invisible obstacle entity for collidable object: Wall.001
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Created invisible obstacle entity for collidable object: Wall.002
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[INFO]	Created invisible obstacle entity for collidable object: Wall.003
+[Tue Aug  5 21:18:31 2025] ThreadID[30024]	[SUCCESS]	Created all mesh entities for level data
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[EVENT]	Starting to create GPU data from level
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Created VulkanVertexBuffer component
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Created VulkanIndexBuffer component
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Vertex data prepared for GPU transfer
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Index data prepared for GPU transfer
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Triggered vertex buffer update
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Triggered index buffer update
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[SUCCESS]	Level data transferred to GPU buffers
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[EVENT]	Creating entities for level meshes
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Creating ModelManager in registry context
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Bullet
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 0
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Added dynamic mesh entity to collection: Bullet - Mesh 1
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Added MeshCollection for dynamic object: Bullet with 2 meshes and collision interface
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Cactus
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Added dynamic mesh entity to collection: Cactus - Mesh 0
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Added MeshCollection for dynamic object: Cactus with 1 meshes and collision interface
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Initialized GCollision interface and OBB for dynamic object: Turtle
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 0
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 1
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Added dynamic mesh entity to collection: Turtle - Mesh 2
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Added MeshCollection for dynamic object: Turtle with 3 meshes and collision interface
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Created invisible obstacle entity for collidable object: Wall
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Created invisible obstacle entity for collidable object: Wall.001
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Created invisible obstacle entity for collidable object: Wall.002
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[INFO]	Created invisible obstacle entity for collidable object: Wall.003
+[Tue Aug  5 21:18:50 2025] ThreadID[8724]	[SUCCESS]	Created all mesh entities for level data
